@@ -5,7 +5,7 @@
 # 1. Menarik pembaruan kode terbaru dari remote git (jika di dalam repositori git).
 # 2. Mendeteksi docker compose (v2) atau docker-compose (v1).
 # 3. Membangun ulang image Docker dan me-restart container secara otomatis.
-# 4. Melakukan health check memastikan dashboard berjalan di port 8501.
+# 4. Melakukan health check memastikan dashboard berjalan di port 8505.
 # ==============================================================================
 
 set -e
@@ -91,7 +91,7 @@ if [ "$(docker ps -q -f name=^/${CONTAINER_NAME}$)" ]; then
     echo -e "${GREEN}======================================================${NC}"
     echo -e "Detail Container:"
     docker ps --filter name=^/${CONTAINER_NAME}$ --format "table {{.ID}}\t{{.Names}}\t{{.Status}}\t{{.Ports}}"
-    echo -e "\nAkses Dashboard di browser: ${YELLOW}http://<IP-SERVER-ANDA>:8501${NC}"
+    echo -e "\nAkses Dashboard di browser: ${YELLOW}http://<IP-SERVER-ANDA>:8505${NC}"
 else
     echo -e "${RED}======================================================${NC}"
     echo -e "${RED} Warning: Container gagal berjalan! Periksa log berikut: ${NC}"

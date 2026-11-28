@@ -17,7 +17,7 @@ cd C:\duta\tools_duta\uph\analitika-social-media
 ```
 
 Aplikasi otomatis terbuka di browser pada alamat:  
-👉 **`http://localhost:8501`**
+👉 **`http://localhost:8505`**
 
 ---
 
@@ -39,7 +39,7 @@ Folder `dashboard/` ini sudah dibuat **self-contained** (lengkap dengan data, Do
    docker compose up -d --build
    ```
 4. Dashboard otomatis aktif di background! Akses melalui browser:  
-   👉 **`http://IP_VPS_ANDA:8501`**
+   👉 **`http://IP_VPS_ANDA:8505`**
 
 ### Perintah Berguna di VPS:
 - **Melihat status log**: `docker compose logs -f`
