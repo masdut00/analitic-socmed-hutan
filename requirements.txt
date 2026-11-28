@@ -1,0 +1,40 @@
+# ==============================================================================
+# Requirements Proyek UAS: Web and Social Media Analytics (WSMA) - UPH
+# Topik: Analisis Kebakaran Hutan Kalimantan pada Komentar YouTube
+# ==============================================================================
+
+# --- 1. Data Harvesting & Web Scraping (Minggu 1 & 2) ---
+scrapetube>=2.6.0
+youtube-comment-downloader>=0.1.84
+requests>=2.31.0
+
+# --- 2. Data Manipulation & Storage ---
+pandas>=2.1.0
+numpy>=1.26.0
+openpyxl>=3.1.2
+
+# --- 3. Text Preprocessing & NLP (Minggu 2 & 3) ---
+nltk>=3.8.1
+regex>=2024.0.0
+# Sastrawi untuk stemming/lemmatization Bahasa Indonesia (opsional/alternatif leksikon)
+PySastrawi>=1.2.0
+
+# --- 4. Analytics: Sentiment & Topic Modeling (Minggu 3) ---
+scikit-learn>=1.3.0
+gensim>=4.3.2
+# HuggingFace & PyTorch untuk model IndoBERT (analisis sentimen modern)
+transformers>=4.35.0
+torch>=2.1.0
+
+# --- 5. Visualization & Interactive Dashboard (Minggu 4) ---
+matplotlib>=3.8.0
+seaborn>=0.13.0
+wordcloud>=1.9.3
+streamlit>=1.30.0
+plotly>=5.18.0
+
+# --- 6. Reproducibility & Notebook Quality Audit (Minggu 5) ---
+jupyter>=1.0.0
+notebook>=7.0.0
+nbconvert>=7.14.0
+tqdm>=4.66.0
